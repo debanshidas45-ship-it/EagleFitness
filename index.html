@@ -53,6 +53,7 @@
       <ul class="nav-menu" id="navMenu" role="navigation">
         <li><a href="#hero" class="nav-link active">Home</a></li>
         <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
         <li><a href="#reviews" class="nav-link">Reviews</a></li>
         <li><a href="#equipment" class="nav-link">Equipment</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -228,7 +229,137 @@
     </div>
   </section>
 
-  <!-- ==================== EQUIPMENT SECTION ==================== -->
+  <!-- ==================== MEMBERSHIP PRICING SECTION ==================== -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="section-title">Membership Plans</h2>
+      <p class="section-subtitle">Choose the plan that fits your goals</p>
+
+      <!-- Pricing Toggle -->
+      <div class="pricing-toggle">
+        <span class="toggle-label monthly active">Monthly</span>
+        <button class="toggle-switch" id="pricingToggle" aria-label="Toggle yearly pricing"></button>
+        <span class="toggle-label yearly">Yearly <span class="discount-badge">Save 20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <i class="fa-solid fa-dumbbell plan-icon"></i>
+            <h3>Basic</h3>
+          </div>
+          <div class="card-price">
+            <span class="currency">₹</span><span class="amount monthly-price">999</span><span class="amount yearly-price" style="display:none;">9,999</span>
+            <span class="duration">/mo</span>
+          </div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> Gym Equipment Access</li>
+            <li><i class="fa-solid fa-check"></i> Locker Room</li>
+            <li><i class="fa-solid fa-check"></i> Free WiFi</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Cardio Zone</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal Training</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Join Now</a>
+        </div>
+
+        <!-- Standard Plan -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <i class="fa-solid fa-fire plan-icon"></i>
+            <h3>Standard</h3>
+          </div>
+          <div class="card-price">
+            <span class="currency">₹</span><span class="amount monthly-price">1,999</span><span class="amount yearly-price" style="display:none;">19,999</span>
+            <span class="duration">/mo</span>
+          </div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> Gym Equipment Access</li>
+            <li><i class="fa-solid fa-check"></i> Locker Room</li>
+            <li><i class="fa-solid fa-check"></i> Free WiFi</li>
+            <li><i class="fa-solid fa-check"></i> Cardio Zone</li>
+            <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal Training</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Join Now</a>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card featured">
+          <div class="popular-badge">Most Popular</div>
+          <div class="card-header">
+            <i class="fa-solid fa-crown plan-icon"></i>
+            <h3>Premium</h3>
+          </div>
+          <div class="card-price">
+            <span class="currency">₹</span><span class="amount monthly-price">2,999</span><span class="amount yearly-price" style="display:none;">28,999</span>
+            <span class="duration">/mo</span>
+          </div>
+          <ul class="card-features">
+            <li><i class="fa-solid fa-check"></i> All Gym Access</li>
+            <li><i class="fa-solid fa-check"></i> Premium Locker</li>
+            <li><i class="fa-solid fa-check"></i> Free WiFi & Supplements</li>
+            <li><i class="fa-solid fa-check"></i> Cardio & Functional Zone</li>
+            <li><i class="fa-solid fa-check"></i> 2 PT Sessions/Month</li>
+          </ul>
+          <a href="#contact" class="btn-plan btn-featured">Join Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PERSONAL TRAINING SECTION ==================== -->
+  <section id="training" class="training">
+    <div class="container">
+      <h2 class="section-title">Personal Training</h2>
+      <p class="section-subtitle">1-on-1 expert guidance to crush your goals</p>
+      <div class="training-grid">
+        <div class="training-card">
+          <div class="training-duration">1 Month</div>
+          <div class="training-price">₹3,000</div>
+          <p>Perfect for beginners to start strong</p>
+          <a href="#contact" class="btn-training">Start Training</a>
+        </div>
+        <div class="training-card">
+          <div class="training-duration">3 Months</div>
+          <div class="training-price">₹8,000</div>
+          <p>Build consistency & see real results</p>
+          <a href="#contact" class="btn-training">Start Training</a>
+        </div>
+        <div class="training-card featured">
+          <div class="popular-badge">Best Value</div>
+          <div class="training-duration">6 Months</div>
+          <div class="training-price">₹15,000</div>
+          <p>Transform your body completely</p>
+          <a href="#contact" class="btn-training btn-featured">Start Training</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SPECIAL OFFERS SECTION ==================== -->
+  <section id="offers" class="offers">
+    <div class="container">
+      <h2 class="section-title">Special Offers</h2>
+      <p class="section-subtitle">Don't miss out on these exclusive deals</p>
+      <div class="offers-grid">
+        <div class="offer-card">
+          <div class="offer-icon"><i class="fa-solid fa-percent"></i></div>
+          <h3>20% OFF for New Members</h3>
+          <p>Join today and get 20% off your first month membership!</p>
+        </div>
+        <div class="offer-card">
+          <div class="offer-icon"><i class="fa-solid fa-gift"></i></div>
+          <h3>Free Diet Plan</h3>
+          <p>Get a personalized diet plan absolutely free with any 3+ month plan.</p>
+        </div>
+        <div class="offer-card">
+          <div class="offer-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Refer a Friend</h3>
+          <p>Refer a friend and get 1 month free when they join!</p>
+        </div>
+      </div>
+    </div>
+  </section>
   <section id="equipment" class="equipment">
     <div class="container">
       <h2 class="section-title">Our Equipment</h2>
@@ -237,7 +368,7 @@
         <!-- Dumbbells -->
         <div class="equipment-card">
           <div class="equipment-image">
-            <img src="https://images.unsplash.com/photo-1638536532686-d610adfc5e30?q=80&w=600&auto=format&fit=crop"
+            <img src="https://images.unsplash.com/photo-1586401100295-7a8096fd231a?q=80&w=600&auto=format&fit=crop"
               alt="Dumbbells" loading="lazy" decoding="async">
           </div>
           <div class="equipment-info">

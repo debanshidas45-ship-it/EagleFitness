@@ -98,10 +98,34 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', updateActiveLink, { passive: true });
 
   // ========================================
+  // PRICING TOGGLE (Monthly / Yearly)
+  // ========================================
+  const pricingToggle = document.getElementById('pricingToggle');
+  const monthlyLabels = document.querySelectorAll('.toggle-label.monthly');
+  const yearlyLabels = document.querySelectorAll('.toggle-label.yearly');
+  const monthlyPrices = document.querySelectorAll('.monthly-price');
+  const yearlyPrices = document.querySelectorAll('.yearly-price');
+  const durations = document.querySelectorAll('.duration');
+
+  if (pricingToggle) {
+    pricingToggle.addEventListener('click', () => {
+      pricingToggle.classList.toggle('active');
+      const isYearly = pricingToggle.classList.contains('active');
+
+      monthlyLabels.forEach(label => label.classList.toggle('active', !isYearly));
+      yearlyLabels.forEach(label => label.classList.toggle('active', isYearly));
+
+      monthlyPrices.forEach(price => price.style.display = isYearly ? 'none' : 'inline');
+      yearlyPrices.forEach(price => price.style.display = isYearly ? 'inline' : 'none');
+      durations.forEach(dur => dur.textContent = isYearly ? '/yr' : '/mo');
+    });
+  }
+
+  // ========================================
   // SCROLL FADE-IN ANIMATION
   // ========================================
   const fadeElements = document.querySelectorAll(
-    '.gallery-item, .review-card, .equipment-card, .contact-card'
+    '.gallery-item, .review-card, .pricing-card, .training-card, .offer-card, .equipment-card, .contact-card'
   );
 
   // Add fade-in class
